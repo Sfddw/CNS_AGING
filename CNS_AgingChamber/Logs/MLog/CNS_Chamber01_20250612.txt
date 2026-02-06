@@ -1,0 +1,260 @@
+[08:52:05 353] 031925353	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-06-12 PM Mode
+[08:52:05 378] 031925378	[UDP] : Connected
+[08:52:05 390] 031925390	Comport : Open Fail
+[09:09:38 508] 032978508	[Exit Program] : Button Click
+[09:09:38 514] 032978514	[Question Message Event] : Dialog Open
+[09:09:38 520] 032978520	[Question Message] : Do you want Program Exit ?
+[09:09:39 211] 032979211	[Question Message Event] : Confirm
+[09:09:39 230] 032979230	[Exit Program] : Aging Stop - ALL Channel
+[09:09:39 231] 032979231	[Exit Program] : Power Off - ALL Channel
+[09:09:39 243] 032979243	[Power OFF] : Group-A
+[09:09:39 256] 032979256	[Power OFF] : Group-B
+[09:09:39 262] 032979262	[Power OFF] : Group-C
+[09:09:39 278] 032979278	[Power OFF] : Group-D
+[09:09:39 294] 032979294	[Power OFF] : Group-E
+[09:09:39 311] 032979311	[Power OFF] : Group-F
+[09:09:39 329] 032979329	[UDP] : Disconnected
+[09:10:27 580] 033027580	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-06-12 PM Mode
+[09:10:27 593] 033027593	[UDP] : Connected
+[09:10:27 621] 033027621	Comport : Open Fail
+[09:10:55 904] 033055904	[Fusing] : System Data, GROUP-A
+[09:10:56 568] 033056568	[Fusing] : Group Control Data, GROUP-A
+[09:11:00 367] 033060367	[Question Message Event] : Dialog Open
+[09:11:00 367] 033060367	[Question Message] : Do you want use previous aging time?
+[09:11:04 471] 033064471	[Question Message Event] : Cancel
+[09:11:04 486] 033064486	[Aging Start] : Aging Time Reset
+[09:11:04 804] 033064804	[Aging Start] : GROUP-A
+[09:11:04 809] 033064809	[Power ON] : Group-A
+[09:11:05 310] 033065310	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:11:21 030] 033081030	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:1.32A  Measure:0.50A
+[09:11:21 030] 033081030	[Alarm Log] : [ICC High Limit] Set:1.32A  Measure:0.50A
+[09:11:21 072] 033081072	[Error Message View] : Dialog Open
+[09:11:30 634] 033090634	[Aging End] : GROUP-A
+[09:11:30 738] 033090738	[Power OFF] : Group-A
+[09:11:53 221] 033113221	[Exit Program] : Button Click
+[09:11:53 221] 033113221	[Question Message Event] : Dialog Open
+[09:11:53 237] 033113237	[Question Message] : Do you want Program Exit ?
+[09:11:55 141] 033115141	[Question Message Event] : Confirm
+[09:11:55 162] 033115162	[Exit Program] : Aging Stop - ALL Channel
+[09:11:55 162] 033115162	[Exit Program] : Power Off - ALL Channel
+[09:11:55 162] 033115162	[Power OFF] : Group-A
+[09:11:55 189] 033115189	[Power OFF] : Group-B
+[09:11:55 206] 033115206	[Power OFF] : Group-C
+[09:11:55 224] 033115224	[Power OFF] : Group-D
+[09:11:55 241] 033115241	[Power OFF] : Group-E
+[09:11:55 257] 033115257	[Power OFF] : Group-F
+[09:11:55 273] 033115273	[UDP] : Disconnected
+[09:14:15 580] 033255580	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-06-12 PM Mode
+[09:14:15 580] 033255580	[UDP] : Connected
+[09:14:15 610] 033255610	Comport : Open Fail
+[09:14:16 360] 033256360	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:1.32A  Measure:0.50A
+[09:14:16 360] 033256360	[Alarm Log] : [ICC High Limit] Set:1.32A  Measure:0.50A
+[09:14:16 377] 033256377	[Error Message View] : Dialog Open
+[09:14:22 782] 033262782	[Aging End] : GROUP-A
+[09:14:22 898] 033262898	[Power OFF] : Group-A
+[09:14:26 871] 033266871	[Fusing] : System Data, GROUP-A
+[09:14:27 533] 033267533	[Fusing] : Group Control Data, GROUP-A
+[09:14:33 580] 033273580	[Model Information] : Dialog Open
+[09:15:03 664] 033303664	[Question Message Event] : Dialog Open
+[09:15:03 664] 033303664	[Question Message] : Do you want to save the model information?
+[09:15:04 434] 033304434	[Question Message Event] : Confirm
+[09:16:46 286] 033406286	[Model Information] : Dialog Open
+[09:16:56 156] 033416156	[Fusing] : System Data, GROUP-A
+[09:16:56 805] 033416805	[Fusing] : Group Control Data, GROUP-A
+[09:16:59 354] 033419354	[Question Message Event] : Dialog Open
+[09:16:59 354] 033419354	[Question Message] : Do you want use previous aging time?
+[09:17:00 700] 033420700	[Question Message Event] : Cancel
+[09:17:00 708] 033420708	[Aging Start] : Aging Time Reset
+[09:17:00 984] 033420984	[Aging Start] : GROUP-A
+[09:17:00 999] 033420999	[Power ON] : Group-A
+[09:17:01 476] 033421476	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:17:05 068] 033425068	Aging Error [GROUP-A  CH-01] : [ICC Low Limit] Set:0.30A  Measure:0.00A
+[09:17:05 068] 033425068	[Error Message View] : Dialog Open
+[09:17:26 203] 033446203	Aging Error [GROUP-A  CH-02] : [ICC Low Limit] Set:0.00A  Measure:0.00A
+[09:17:26 217] 033446217	[Error Message View] : Dialog Open
+[09:17:27 124] 033447124	Aging Error [GROUP-A  CH-05] : [ICC Low Limit] Set:0.30A  Measure:0.00A
+[09:17:27 133] 033447133	[Error Message View] : Dialog Open
+[09:17:27 725] 033447725	Aging Error [GROUP-A  CH-06] : [ICC Low Limit] Set:0.00A  Measure:0.02A
+[09:17:27 741] 033447741	[Error Message View] : Dialog Open
+[09:17:34 219] 033454219	[Aging End] : GROUP-A
+[09:17:34 333] 033454333	[Power OFF] : Group-A
+[09:17:41 608] 033461608	[Fusing] : System Data, GROUP-A
+[09:17:42 269] 033462269	[Fusing] : Group Control Data, GROUP-A
+[09:17:44 086] 033464086	[Model Information] : Dialog Open
+[09:17:55 257] 033475257	[Question Message Event] : Dialog Open
+[09:17:55 257] 033475257	[Question Message] : Do you want to save the model information?
+[09:17:56 177] 033476177	[Question Message Event] : Confirm
+[09:18:02 107] 033482107	[Fusing] : System Data, GROUP-A
+[09:18:02 767] 033482767	[Fusing] : Group Control Data, GROUP-A
+[09:18:03 492] 033483492	[Question Message Event] : Dialog Open
+[09:18:03 492] 033483492	[Question Message] : Do you want use previous aging time?
+[09:18:04 354] 033484354	[Question Message Event] : Cancel
+[09:18:04 365] 033484365	[Aging Start] : Aging Time Reset
+[09:18:04 896] 033484896	[Aging Start] : GROUP-A
+[09:18:04 905] 033484905	[Power ON] : Group-A
+[09:18:05 397] 033485397	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:18:24 108] 033504108	[Model Information] : Dialog Open
+[09:18:52 819] 033532819	[Aging End] : GROUP-A
+[09:18:52 925] 033532925	[Power OFF] : Group-A
+[09:18:54 564] 033534564	[Model Information] : Dialog Open
+[09:19:06 887] 033546887	[Question Message Event] : Dialog Open
+[09:19:06 887] 033546887	[Question Message] : Do you want to save the model information?
+[09:19:08 205] 033548205	[Question Message Event] : Cancel
+[09:19:13 729] 033553729	[Question Message Event] : Dialog Open
+[09:19:13 744] 033553744	[Question Message] : Do you want to save the model information?
+[09:19:14 548] 033554548	[Question Message Event] : Confirm
+[09:19:25 314] 033565314	[Fusing] : System Data, GROUP-A
+[09:19:25 979] 033565979	[Fusing] : Group Control Data, GROUP-A
+[09:19:27 408] 033567408	[Question Message Event] : Dialog Open
+[09:19:27 408] 033567408	[Question Message] : Do you want use previous aging time?
+[09:19:28 426] 033568426	[Question Message Event] : Cancel
+[09:19:28 430] 033568430	[Aging Start] : Aging Time Reset
+[09:19:28 878] 033568878	[Aging Start] : GROUP-A
+[09:19:28 883] 033568883	[Power ON] : Group-A
+[09:19:29 363] 033569363	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:19:58 157] 033598157	[Aging End] : GROUP-A
+[09:19:58 273] 033598273	[Power OFF] : Group-A
+[09:20:03 234] 033603234	[Model Information] : Dialog Open
+[09:20:11 568] 033611568	[Question Message Event] : Dialog Open
+[09:20:11 568] 033611568	[Question Message] : Do you want to save the model information?
+[09:20:12 317] 033612317	[Question Message Event] : Confirm
+[09:20:18 666] 033618666	[Fusing] : System Data, GROUP-A
+[09:20:19 330] 033619330	[Fusing] : Group Control Data, GROUP-A
+[09:20:20 668] 033620668	[Question Message Event] : Dialog Open
+[09:20:20 668] 033620668	[Question Message] : Do you want use previous aging time?
+[09:20:21 984] 033621984	[Question Message Event] : Cancel
+[09:20:22 128] 033622128	[Aging Start] : Aging Time Reset
+[09:20:22 436] 033622436	[Aging Start] : GROUP-A
+[09:20:22 443] 033622443	[Power ON] : Group-A
+[09:20:22 933] 033622933	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:20:26 484] 033626484	[Aging End] : GROUP-A
+[09:20:26 593] 033626593	[Power OFF] : Group-A
+[09:20:28 382] 033628382	[Model Information] : Dialog Open
+[09:20:40 567] 033640567	[Question Message Event] : Dialog Open
+[09:20:40 567] 033640567	[Question Message] : Do you want to save the model information?
+[09:20:41 319] 033641319	[Question Message Event] : Confirm
+[09:20:48 142] 033648142	[Fusing] : System Data, GROUP-A
+[09:20:48 804] 033648804	[Fusing] : Group Control Data, GROUP-A
+[09:20:51 352] 033651352	[Question Message Event] : Dialog Open
+[09:20:51 365] 033651365	[Question Message] : Do you want use previous aging time?
+[09:20:52 172] 033652172	[Question Message Event] : Cancel
+[09:20:52 189] 033652189	[Aging Start] : Aging Time Reset
+[09:20:52 500] 033652500	[Aging Start] : GROUP-A
+[09:20:52 504] 033652504	[Power ON] : Group-A
+[09:20:52 973] 033652973	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:20:54 802] 033654802	Aging Error [GROUP-A  CH-04] : [ICC High Limit] Set:0.40A  Measure:0.49A
+[09:20:54 802] 033654802	[Error Message View] : Dialog Open
+[09:21:08 281] 033668281	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:0.40A  Measure:0.50A
+[09:21:08 284] 033668284	[Error Message View] : Dialog Open
+[09:21:26 958] 033686958	[Aging End] : GROUP-A
+[09:21:27 070] 033687070	[Power OFF] : Group-A
+[09:21:28 927] 033688927	[Fusing] : System Data, GROUP-A
+[09:21:29 587] 033689587	[Fusing] : Group Control Data, GROUP-A
+[09:21:38 549] 033698549	[Question Message Event] : Dialog Open
+[09:21:38 549] 033698549	[Question Message] : Do you want use previous aging time?
+[09:21:39 645] 033699645	[Question Message Event] : Cancel
+[09:21:39 656] 033699656	[Aging Start] : Aging Time Reset
+[09:21:39 938] 033699938	[Aging Start] : GROUP-A
+[09:21:39 938] 033699938	[Power ON] : Group-A
+[09:21:40 435] 033700435	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:21:41 654] 033701654	Aging Error [GROUP-A  CH-04] : [ICC High Limit] Set:0.40A  Measure:0.49A
+[09:21:41 654] 033701654	[Error Message View] : Dialog Open
+[09:22:29 721] 033749721	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:0.40A  Measure:0.50A
+[09:22:29 725] 033749725	[Error Message View] : Dialog Open
+[09:22:31 867] 033751867	[Aging End] : GROUP-A
+[09:22:31 975] 033751975	[Power OFF] : Group-A
+[09:22:34 164] 033754164	[Fusing] : System Data, GROUP-A
+[09:22:34 819] 033754819	[Fusing] : Group Control Data, GROUP-A
+[09:22:41 985] 033761985	[Fusing] : System Data, GROUP-A
+[09:22:42 643] 033762643	[Fusing] : Group Control Data, GROUP-A
+[09:22:43 426] 033763426	[Question Message Event] : Dialog Open
+[09:22:43 426] 033763426	[Question Message] : Do you want use previous aging time?
+[09:22:44 305] 033764305	[Question Message Event] : Cancel
+[09:22:44 325] 033764325	[Aging Start] : Aging Time Reset
+[09:22:44 606] 033764606	[Aging Start] : GROUP-A
+[09:22:44 617] 033764617	[Power ON] : Group-A
+[09:22:45 111] 033765111	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:22:47 859] 033767859	Aging Error [GROUP-A  CH-04] : [ICC High Limit] Set:0.40A  Measure:0.49A
+[09:22:47 864] 033767864	[Error Message View] : Dialog Open
+[09:23:42 370] 033822370	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:0.40A  Measure:0.50A
+[09:23:42 377] 033822377	[Error Message View] : Dialog Open
+[09:23:44 156] 033824156	[Aging End] : GROUP-A
+[09:23:44 266] 033824266	[Power OFF] : Group-A
+[09:23:46 688] 033826688	[Fusing] : System Data, GROUP-A
+[09:23:47 353] 033827353	[Fusing] : Group Control Data, GROUP-A
+[09:24:43 239] 033883239	[Fusing] : System Data, GROUP-A
+[09:24:43 895] 033883895	[Fusing] : Group Control Data, GROUP-A
+[09:24:53 919] 033893919	[Question Message Event] : Dialog Open
+[09:24:53 919] 033893919	[Question Message] : Do you want use previous aging time?
+[09:24:59 122] 033899122	[Question Message Event] : Cancel
+[09:24:59 134] 033899134	[Aging Start] : Aging Time Reset
+[09:24:59 450] 033899450	[Aging Start] : GROUP-A
+[09:24:59 467] 033899467	[Power ON] : Group-A
+[09:24:59 970] 033899970	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:25:01 680] 033901680	Aging Error [GROUP-A  CH-04] : [ICC High Limit] Set:0.40A  Measure:0.43A
+[09:25:01 680] 033901680	[Error Message View] : Dialog Open
+[09:25:17 800] 033917800	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:0.40A  Measure:0.50A
+[09:25:17 811] 033917811	[Error Message View] : Dialog Open
+[09:25:19 386] 033919386	[Aging End] : GROUP-A
+[09:25:19 485] 033919485	[Power OFF] : Group-A
+[09:25:23 370] 033923370	[Fusing] : System Data, GROUP-A
+[09:25:24 028] 033924028	[Fusing] : Group Control Data, GROUP-A
+[09:25:25 898] 033925898	[Question Message Event] : Dialog Open
+[09:25:25 898] 033925898	[Question Message] : Do you want use previous aging time?
+[09:25:26 698] 033926698	[Question Message Event] : Cancel
+[09:25:26 719] 033926719	[Aging Start] : Aging Time Reset
+[09:25:26 999] 033926999	[Aging Start] : GROUP-A
+[09:25:27 014] 033927014	[Power ON] : Group-A
+[09:25:27 516] 033927516	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:25:28 445] 033928445	Aging Error [GROUP-A  CH-04] : [ICC High Limit] Set:0.40A  Measure:0.41A
+[09:25:28 462] 033928462	[Error Message View] : Dialog Open
+[09:42:30 780] 034950780	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:0.40A  Measure:0.49A
+[09:42:30 781] 034950781	[Error Message View] : Dialog Open
+[09:43:50 977] 035030977	[Aging End] : GROUP-A
+[09:43:51 086] 035031086	[Power OFF] : Group-A
+[09:43:53 916] 035033916	[Fusing] : System Data, GROUP-A
+[09:43:54 572] 035034572	[Fusing] : Group Control Data, GROUP-A
+[09:44:02 921] 035042921	[Model Information] : Dialog Open
+[09:44:09 877] 035049877	[Question Message Event] : Dialog Open
+[09:44:09 888] 035049888	[Question Message] : Do you want to save the model information?
+[09:44:10 632] 035050632	[Question Message Event] : Confirm
+[09:44:34 866] 035074866	[Fusing] : System Data, GROUP-A
+[09:44:35 525] 035075525	[Fusing] : Group Control Data, GROUP-A
+[09:44:36 866] 035076866	[Question Message Event] : Dialog Open
+[09:44:36 866] 035076866	[Question Message] : Do you want use previous aging time?
+[09:44:37 867] 035077867	[Question Message Event] : Cancel
+[09:44:38 081] 035078081	[Aging Start] : Aging Time Reset
+[09:44:38 399] 035078399	[Aging Start] : GROUP-A
+[09:44:38 404] 035078404	[Power ON] : Group-A
+[09:44:38 894] 035078894	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[09:53:13 669] 035593669	Aging Error [GROUP-A  CH-06] : [ICC High Limit] Set:1.24A  Measure:0.49A
+[09:53:13 679] 035593679	[Error Message View] : Dialog Open
+[09:53:38 952] 035618952	[Aging End] : GROUP-A
+[09:53:39 068] 035619068	[Power OFF] : Group-A
+[09:53:41 119] 035621119	[Fusing] : System Data, GROUP-A
+[09:53:41 776] 035621776	[Fusing] : Group Control Data, GROUP-A
+[09:53:48 078] 035628078	[Fusing] : System Data, GROUP-A
+[09:53:48 736] 035628736	[Fusing] : Group Control Data, GROUP-A
+[09:53:49 482] 035629482	[Question Message Event] : Dialog Open
+[09:53:49 482] 035629482	[Question Message] : Do you want use previous aging time?
+[09:53:50 256] 035630256	[Question Message Event] : Cancel
+[09:53:50 403] 035630403	[Aging Start] : Aging Time Reset
+[09:53:50 714] 035630714	[Aging Start] : GROUP-A
+[09:53:50 719] 035630719	[Power ON] : Group-A
+[09:53:51 203] 035631203	[AGING PATTERN INFO] : GROUP-A   Pattern Group [RGB]     Pattern Count [5]
+[10:00:31 550] 036031550	[Aging End] : GROUP-A
+[10:00:31 657] 036031657	[Power OFF] : Group-A
+[11:05:09 308] 039909308	[Model Information] : Dialog Open
+[11:35:19 065] 041719065	[Exit Program] : Button Click
+[11:35:19 075] 041719075	[Question Message Event] : Dialog Open
+[11:35:19 093] 041719093	[Question Message] : Do you want Program Exit ?
+[11:35:19 968] 041719968	[Question Message Event] : Confirm
+[11:35:19 980] 041719980	[Exit Program] : Aging Stop - ALL Channel
+[11:35:19 980] 041719980	[Exit Program] : Power Off - ALL Channel
+[11:35:20 005] 041720005	[Power OFF] : Group-A
+[11:35:20 028] 041720028	[Power OFF] : Group-B
+[11:35:20 043] 041720043	[Power OFF] : Group-C
+[11:35:20 068] 041720068	[Power OFF] : Group-D
+[11:35:20 099] 041720099	[Power OFF] : Group-E
+[11:35:20 114] 041720114	[Power OFF] : Group-F
+[11:35:20 130] 041720130	[UDP] : Disconnected

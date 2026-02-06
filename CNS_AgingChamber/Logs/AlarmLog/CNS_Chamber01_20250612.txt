@@ -1,0 +1,2 @@
+[09:11:21 031] 033081031	[Alarm Log] : [ICC High Limit] Set:1.32A  Measure:0.50A
+[09:14:16 370] 033256370	[Alarm Log] : [ICC High Limit] Set:1.32A  Measure:0.50A

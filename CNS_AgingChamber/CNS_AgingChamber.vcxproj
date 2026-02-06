@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{95E666F1-77F1-454E-8937-7F72D6069302}</ProjectGuid>
+    <RootNamespace>CNS_AgingChamber</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>16.0.30523.133</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./XImageInc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>./XImageLib/cximageu.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./XImageInc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>./XImageLib/cximageu.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <AdditionalIncludeDirectories>./XImageInc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>./XImageLib/cximageu.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <AdditionalIncludeDirectories>./XImageInc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>./XImageLib/cximageu.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AutoFirmware.cpp" />
+    <ClCompile Include="BMPDownload.cpp" />
+    <ClCompile Include="BmpInfo.cpp" />
+    <ClCompile Include="CAlarmMessageView.cpp" />
+    <ClCompile Include="CErrorHistoryView.cpp" />
+    <ClCompile Include="CNS_AgingChamber.cpp" />
+    <ClCompile Include="CNS_AgingChamberDlg.cpp" />
+    <ClCompile Include="Command.cpp" />
+    <ClCompile Include="CompleteMessageView.cpp" />
+    <ClCompile Include="CAlarmMessageViewThread.cpp" />
+    <ClCompile Include="ErrorMassgeView.cpp" />
+    <ClCompile Include="GradientStatic.cpp" />
+    <ClCompile Include="IniProfile.cpp" />
+    <ClCompile Include="Initialize.cpp" />
+    <ClCompile Include="MessageError.cpp" />
+    <ClCompile Include="MessageQuestion.cpp" />
+    <ClCompile Include="ModeInfoA.cpp" />
+    <ClCompile Include="ModeInfoB.cpp" />
+    <ClCompile Include="ModelBase.cpp" />
+    <ClCompile Include="ModelScenario.cpp" />
+    <ClCompile Include="Password.cpp" />
+    <ClCompile Include="Pattern.cpp" />
+    <ClCompile Include="PatternInfo.cpp" />
+    <ClCompile Include="Rs232Ctrl.cpp" />
+    <ClCompile Include="Rs232Port.cpp" />
+    <ClCompile Include="SensorView.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="System.cpp" />
+    <ClCompile Include="T2CmdGen.cpp" />
+    <ClCompile Include="UDPSocket.cpp" />
+    <ClCompile Include="UserId.cpp" />
+    <ClCompile Include="XTabCtrl.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AutoFirmware.h" />
+    <ClInclude Include="BMPDownload.h" />
+    <ClInclude Include="BmpInfo.h" />
+    <ClInclude Include="CAlarmMessageView.h" />
+    <ClInclude Include="CErrorHistoryView.h" />
+    <ClInclude Include="CNS_AgingChamber.h" />
+    <ClInclude Include="CNS_AgingChamberDlg.h" />
+    <ClInclude Include="Command.h" />
+    <ClInclude Include="CompleteMessageView.h" />
+    <ClInclude Include="CAlarmMessageViewThread.h" />
+    <ClInclude Include="ErrorMassgeView.h" />
+    <ClInclude Include="GlobalDefine.h" />
+    <ClInclude Include="GradientStatic.h" />
+    <ClInclude Include="IniProfile.h" />
+    <ClInclude Include="Initialize.h" />
+    <ClInclude Include="MessageError.h" />
+    <ClInclude Include="MessageQuestion.h" />
+    <ClInclude Include="ModeInfoA.h" />
+    <ClInclude Include="ModeInfoB.h" />
+    <ClInclude Include="ModelBase.h" />
+    <ClInclude Include="ModelScenario.h" />
+    <ClInclude Include="Password.h" />
+    <ClInclude Include="Pattern.h" />
+    <ClInclude Include="PatternInfo.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="Rs232Ctrl.h" />
+    <ClInclude Include="Rs232Port.h" />
+    <ClInclude Include="SensorView.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="Struct.h" />
+    <ClInclude Include="System.h" />
+    <ClInclude Include="T2CmdGen.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="UDPSocket.h" />
+    <ClInclude Include="UserId.h" />
+    <ClInclude Include="XTabCtrl.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\CNS_AgingChamber_20200710\CNS_AgingChamber\res\m_ptn_info_n.bmp" />
+    <Image Include="res\alarm.bmp" />
+    <Image Include="res\alarm.ico" />
+    <Image Include="res\alarmlight_N.bmp" />
+    <Image Include="res\alarm_F.bmp" />
+    <Image Include="res\alarm_N.bmp" />
+    <Image Include="res\bitmap2.bmp" />
+    <Image Include="res\bmpinfo_tit.bmp" />
+    <Image Include="res\Btn_UserID_F.bmp" />
+    <Image Include="res\Btn_UserID_N.bmp" />
+    <Image Include="res\Btn_UserID_N.png" />
+    <Image Include="res\Cancel.bmp" />
+    <Image Include="res\Cancel2.bmp" />
+    <Image Include="res\Cancel2.png" />
+    <Image Include="res\Cancel3.bmp" />
+    <Image Include="res\Cancel_F.bmp" />
+    <Image Include="res\Cancel_F2.bmp" />
+    <Image Include="res\Cancel_F2.png" />
+    <Image Include="res\Cancel_F3.bmp" />
+    <Image Include="res\CNS_AgingChamber.ico" />
+    <Image Include="res\copy_F.bmp" />
+    <Image Include="res\copy_N.bmp" />
+    <Image Include="res\error_f.bmp" />
+    <Image Include="res\error_n.bmp" />
+    <Image Include="res\exit_f.bmp" />
+    <Image Include="res\exit_n.bmp" />
+    <Image Include="res\firmwareinfo_tit.bmp" />
+    <Image Include="res\group_ctrlboard.bmp" />
+    <Image Include="res\ico_disable.ico" />
+    <Image Include="res\ico_enable.ico" />
+    <Image Include="res\modelinfo_tit.bmp" />
+    <Image Include="res\m_bmp_info_f.bmp" />
+    <Image Include="res\m_bmp_info_n.bmp" />
+    <Image Include="res\m_firmware_inf_f.bmp" />
+    <Image Include="res\m_firmware_inf_n.bmp" />
+    <Image Include="res\m_model_info_f.bmp" />
+    <Image Include="res\m_model_info_n.bmp" />
+    <Image Include="res\m_ptn_info_f.bmp" />
+    <Image Include="res\m_ptn_info_n.bmp" />
+    <Image Include="res\m_system_info_f.bmp" />
+    <Image Include="res\m_system_info_n.bmp" />
+    <Image Include="res\m_user_id_f.bmp" />
+    <Image Include="res\m_user_id_n.bmp" />
+    <Image Include="res\ptninfo_tit.bmp" />
+    <Image Include="res\question.bmp" />
+    <Image Include="res\save.bmp" />
+    <Image Include="res\save_F.bmp" />
+    <Image Include="res\sensor_view.bmp" />
+    <Image Include="res\systeminfo_tit.bmp" />
+    <Image Include="res\TimeSystem_Logo.bmp" />
+    <Image Include="res\TimeSystem_Logo.png" />
+    <Image Include="res\TimeSystem_Logo_s.bmp" />
+    <Image Include="res\userId.bmp" />
+    <Image Include="res\userid_tit.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CNS_AgingChamber.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.md" />
+    <None Include="res\CNS_AgingChamber.rc2" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="CNS_AgingChamber.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,48 @@
+[07:15:44 160] 026144160	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-06-12 PM Mode
+[07:15:44 175] 026144175	[UDP] : Connected
+[07:15:44 200] 026144200	Comport : Open Fail
+[07:15:51 890] 026151890	[Exit Program] : Button Click
+[07:15:51 898] 026151898	[Question Message Event] : Dialog Open
+[07:15:51 898] 026151898	[Question Message] : Do you want Program Exit ?
+[07:15:52 561] 026152561	[Question Message Event] : Confirm
+[07:15:52 569] 026152569	[Exit Program] : Aging Stop - ALL Channel
+[07:15:52 569] 026152569	[Exit Program] : Power Off - ALL Channel
+[07:15:52 580] 026152580	[Power OFF] : Group-A
+[07:15:52 591] 026152591	[Power OFF] : Group-B
+[07:15:52 607] 026152607	[Power OFF] : Group-C
+[07:15:52 623] 026152623	[Power OFF] : Group-D
+[07:15:52 640] 026152640	[Power OFF] : Group-E
+[07:15:52 662] 026152662	[Power OFF] : Group-F
+[07:15:52 680] 026152680	[UDP] : Disconnected
+[07:15:58 687] 026158687	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-08-06 PM Mode
+[07:15:58 698] 026158698	[UDP] : Connected
+[07:15:58 716] 026158716	Comport : Open Fail
+[07:16:00 937] 026160937	[Exit Program] : Button Click
+[07:16:00 947] 026160947	[Question Message Event] : Dialog Open
+[07:16:00 947] 026160947	[Question Message] : Do you want Program Exit ?
+[07:16:01 477] 026161477	[Question Message Event] : Confirm
+[07:16:01 546] 026161546	[Exit Program] : Aging Stop - ALL Channel
+[07:16:01 546] 026161546	[Exit Program] : Power Off - ALL Channel
+[07:16:01 557] 026161557	[Power OFF] : Group-A
+[07:16:01 576] 026161576	[Power OFF] : Group-B
+[07:16:01 591] 026161591	[Power OFF] : Group-C
+[07:16:01 607] 026161607	[Power OFF] : Group-D
+[07:16:01 619] 026161619	[Power OFF] : Group-E
+[07:16:01 637] 026161637	[Power OFF] : Group-F
+[07:16:01 652] 026161652	[UDP] : Disconnected
+[07:16:17 463] 026177463	Start Software : DL CNS Auto Aging - 1.4.2_R1  2025-08-06 PM Mode
+[07:16:17 483] 026177483	[UDP] : Connected
+[07:16:17 505] 026177505	Comport : Open Fail
+[07:16:23 079] 026183079	[Exit Program] : Button Click
+[07:16:23 092] 026183092	[Question Message Event] : Dialog Open
+[07:16:23 096] 026183096	[Question Message] : Do you want Program Exit ?
+[07:16:23 796] 026183796	[Question Message Event] : Confirm
+[07:16:23 808] 026183808	[Exit Program] : Aging Stop - ALL Channel
+[07:16:23 808] 026183808	[Exit Program] : Power Off - ALL Channel
+[07:16:23 808] 026183808	[Power OFF] : Group-A
+[07:16:23 848] 026183848	[Power OFF] : Group-B
+[07:16:23 856] 026183856	[Power OFF] : Group-C
+[07:16:23 873] 026183873	[Power OFF] : Group-D
+[07:16:23 890] 026183890	[Power OFF] : Group-E
+[07:16:23 907] 026183907	[Power OFF] : Group-F
+[07:16:23 926] 026183926	[UDP] : Disconnected

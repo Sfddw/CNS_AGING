@@ -1,0 +1,400 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AutoFirmware.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="BMPDownload.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="BmpInfo.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CNS_AgingChamber.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CNS_AgingChamberDlg.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Command.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrorMassgeView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="GradientStatic.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="IniProfile.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Initialize.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MessageError.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MessageQuestion.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ModeInfoA.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ModeInfoB.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelBase.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelScenario.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Password.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Pattern.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="PatternInfo.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Rs232Ctrl.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Rs232Port.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SensorView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="System.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="T2CmdGen.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="UDPSocket.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="UserId.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="XTabCtrl.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CompleteMessageView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CAlarmMessageView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CAlarmMessageViewThread.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CErrorHistoryView.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AutoFirmware.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="BMPDownload.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="BmpInfo.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CNS_AgingChamber.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CNS_AgingChamberDlg.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Command.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrorMassgeView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalDefine.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="GradientStatic.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="IniProfile.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Initialize.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MessageError.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MessageQuestion.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ModeInfoA.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ModeInfoB.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelBase.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelScenario.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Password.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Pattern.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="PatternInfo.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Rs232Ctrl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Rs232Port.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="SensorView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Struct.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="System.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="T2CmdGen.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="UDPSocket.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="UserId.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="XTabCtrl.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CompleteMessageView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CAlarmMessageView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CAlarmMessageViewThread.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CErrorHistoryView.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\alarm.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\alarm.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\alarm_F.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\alarm_N.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\alarmlight_N.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\bmpinfo_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel_F.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\CNS_AgingChamber.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\copy_F.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\copy_N.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\error_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\error_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\exit_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\exit_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\firmwareinfo_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\group_ctrlboard.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\ico_disable.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\ico_enable.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_bmp_info_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_bmp_info_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_firmware_inf_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_firmware_inf_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_model_info_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_model_info_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_ptn_info_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_ptn_info_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="..\..\CNS_AgingChamber_20200710\CNS_AgingChamber\res\m_ptn_info_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_system_info_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_system_info_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_user_id_f.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\m_user_id_n.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\modelinfo_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\ptninfo_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\question.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\save.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\save_F.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\sensor_view.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\systeminfo_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\userId.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\userid_tit.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\TimeSystem_Logo.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\TimeSystem_Logo.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\bitmap2.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\TimeSystem_Logo_s.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Btn_UserID_N.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Btn_UserID_N.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Btn_UserID_F.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel_F2.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel2.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel_F2.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel2.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel3.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\Cancel_F3.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CNS_AgingChamber.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\CNS_AgingChamber.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+    <None Include="ReadMe.md" />
+  </ItemGroup>
+</Project>
