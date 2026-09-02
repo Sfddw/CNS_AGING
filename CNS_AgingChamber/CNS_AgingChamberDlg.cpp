@@ -37,7 +37,7 @@ UINT ThreadPatternRollingGroupA(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -65,7 +65,7 @@ UINT ThreadPatternRollingGroupA(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -107,20 +107,33 @@ UINT ThreadPatternRollingGroupA(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
 					if (ssa_seton == FALSE) {
 						ssa_seton = TRUE;
 						ssa_seton_delay = ::GetTickCount64();
-						m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup(group, ON);
+
+						if (ssa_mode == pDRAUTODlg->SSA_MODE_10MS) {
+							m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup_10ms(group, ON);
+						}
+						else if (ssa_mode == pDRAUTODlg->SSA_MODE_30MS) {
+							m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup_30ms(group, ON);
+						}
 					}
-				} else {
+				}
+				else {
 					if (ssa_seton == FALSE) {
 						ssa_seton = TRUE;
 						ssa_seton_delay = ::GetTickCount64();
-						m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup(group, OFF);
+
+						if (ssa_mode == pDRAUTODlg->SSA_MODE_10MS) {
+							m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup_10ms(group, OFF);
+						}
+						else if (ssa_mode == pDRAUTODlg->SSA_MODE_30MS) {
+							m_pApp->m_pCommand->Gf_setAgingSSAStartStopGroup_30ms(group, OFF);
+						}
 					}
 
 					// Pattern Interval 시간을 계산하여 Pattern을 전환한다.
@@ -258,7 +271,7 @@ UINT ThreadPatternRollingGroupB(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -286,7 +299,7 @@ UINT ThreadPatternRollingGroupB(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -328,7 +341,7 @@ UINT ThreadPatternRollingGroupB(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
@@ -479,7 +492,7 @@ UINT ThreadPatternRollingGroupC(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -507,7 +520,7 @@ UINT ThreadPatternRollingGroupC(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -549,7 +562,7 @@ UINT ThreadPatternRollingGroupC(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
@@ -747,7 +760,7 @@ UINT ThreadPatternRollingGroupD(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -775,7 +788,7 @@ UINT ThreadPatternRollingGroupD(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -817,7 +830,7 @@ UINT ThreadPatternRollingGroupD(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
@@ -968,7 +981,7 @@ UINT ThreadPatternRollingGroupE(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -996,7 +1009,7 @@ UINT ThreadPatternRollingGroupE(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -1038,7 +1051,7 @@ UINT ThreadPatternRollingGroupE(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
@@ -1189,7 +1202,7 @@ UINT ThreadPatternRollingGroupF(LPVOID pParam) {
 	ULONGLONG ptn_stick = 0, ptn_etick = 0, onoff_delay = 0, onoff_stick = 0, onoff_etick = 0, ssa_seton_delay = 0, out_etick = 0;
 	CTime sce_stime, sce_etime, tmpTime;
 	int onoff_en = OFF, onoff_status = ON;
-	int ssa_en = OFF, ssa_seton = FALSE;
+	int ssa_en = OFF, ssa_seton = FALSE, ssa_mode = FALSE;
 	CAlarmMessageViewThread* alarmViewThread[MAX_ALARM];
 
 	while (true) {
@@ -1217,7 +1230,7 @@ UINT ThreadPatternRollingGroupF(LPVOID pParam) {
 						// Scenario의 Pattern Group의 정보를 Load한다.
 						CString ptnGroup;
 						ptnGroup = m_pApp->lpWorkInfo->m_runScePatternGroup[group][m_pApp->m_nSceIndex[group]];
-						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+						pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 
 						float vccMst = 0.0, vccSlv = 0.0, vddMst = 0.0, vddSlv = 0.0, vblMst = 0.0, vblSlv = 0.0, clk1 = 0.0, clk2 = 0.0, vsync = 0.0;
 
@@ -1259,7 +1272,7 @@ UINT ThreadPatternRollingGroupF(LPVOID pParam) {
 					skey.Format(_T("LAST_PATTERNGROUP_%c"), (group + 'A'));
 					Read_SysIniFile(_T("SYSTEM"), skey, &ptnGroup);
 
-					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton);
+					pDRAUTODlg->Gf_loadScenarioPatternList(group, ptnGroup, &ssa_en, &ssa_seton, &ssa_mode);
 				}
 			} else {
 				if (ssa_en == TRUE) {
@@ -2555,7 +2568,8 @@ void CCNS_AgingChamberDlg::Lf_loadCmbPtnGroupList(int group, CString selPatternG
 		m_cboActGrPtnGroupSelList.AddString(lpModelInfo->m_sSceName[i]);
 	}
 
-	m_cboActGrPtnGroupSelList.AddString(_T("SSA"));
+	m_cboActGrPtnGroupSelList.AddString(_T("SSA(10MS)"));
+	m_cboActGrPtnGroupSelList.AddString(_T("SSA(30MS)"));
 	if (hSearch != INVALID_HANDLE_VALUE) {
 		if (wfd.dwFileAttributes != FILE_ATTRIBUTE_DIRECTORY) {
 			strfilename.Format(_T("%s"), wfd.cFileName);
@@ -4365,18 +4379,29 @@ void CCNS_AgingChamberDlg::OnBnClickedBtnFusing() {
 	m_bSendFUSING = TRUE;
 }
 
-void CCNS_AgingChamberDlg::Gf_loadScenarioPatternList(int group, CString ptnGroup, int* ssa_en, int* ssa_seton) {
+void CCNS_AgingChamberDlg::Gf_loadScenarioPatternList(int group, CString ptnGroup, int* ssa_en, int* ssa_seton, int*  ssa_mode) {
 	CString iniFileName, skey, ptnName;
 	int ptn_Index = 0;
 
 	iniFileName.Format(_T("%s\\%s.ptg"), PATH_PATTERN_GROUP, ptnGroup);
-	if (ptnGroup == _T("SSA")) {
+
+	if (ptnGroup == _T("SSA(10MS)")) {
 		*ssa_en = TRUE;
 		*ssa_seton = FALSE;
+		*ssa_mode = SSA_MODE_10MS;
 		ptn_Index = 2;
-	} else {
+	}
+	else if (ptnGroup == _T("SSA(30MS)")) {
+		*ssa_en = TRUE;
+		*ssa_seton = FALSE;
+		*ssa_mode = SSA_MODE_30MS;
+		ptn_Index = 2;
+	}
+	else {
 		*ssa_en = FALSE;
 		*ssa_seton = FALSE;
+		*ssa_mode = SSA_MODE_NONE;
+
 		while (true) {
 			skey.Format(_T("%d"), ptn_Index);
 			Read_ProfileString(iniFileName, _T("PATTERN LIST"), skey, &ptnName);
@@ -4389,7 +4414,8 @@ void CCNS_AgingChamberDlg::Gf_loadScenarioPatternList(int group, CString ptnGrou
 	}
 
 	CString sdata;
-	sdata.Format(_T("GROUP-%c   Pattern Group [%s]     Pattern Count [%d]"), (group + 'A'), ptnGroup, ptn_Index);
+	sdata.Format(_T("GROUP-%c   Pattern Group [%s]     Pattern Count [%d]"),
+		(group + 'A'), ptnGroup, ptn_Index);
 	m_pApp->Gf_writeMLog(_T("[AGING PATTERN INFO]"), sdata);
 }
 

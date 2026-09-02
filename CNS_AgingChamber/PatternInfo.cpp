@@ -212,7 +212,8 @@ void CPatternInfo::Lf_initPatternGroupList() {
 	hSearch = FindFirstFile(strfilepath, &wfd);
 
 	m_lstPtnGroupList.ResetContent();
-	m_lstPtnGroupList.AddString(_T("SSA"));
+	m_lstPtnGroupList.AddString(_T("SSA(10MS)"));
+	m_lstPtnGroupList.AddString(_T("SSA(30MS)"));
 	if (hSearch != INVALID_HANDLE_VALUE) {
 		if (wfd.dwFileAttributes != FILE_ATTRIBUTE_DIRECTORY) {
 			strfilename.Format(_T("%s"), wfd.cFileName);
@@ -340,7 +341,7 @@ void CPatternInfo::OnLbnSelchangeLstPtnGroupList() {
 	if (index == -1)	return;
 
 	m_lstPtnGroupList.GetText(index, patternGroup);
-	if (patternGroup == _T("SSA")) {
+	if (patternGroup == _T("SSA(10MS)") || patternGroup == _T("SSA(30MS)")) {
 		m_lstPtnRegptnList.EnableWindow(FALSE);
 		m_lstPtnPatternList.EnableWindow(FALSE);
 		// 		m_btnPtnDelGroup.EnableWindow(FALSE);

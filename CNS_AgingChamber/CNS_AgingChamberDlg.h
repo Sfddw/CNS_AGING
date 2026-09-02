@@ -121,6 +121,7 @@ private:
 	int		m_nMeasureTestCnt;
 	int		m_nTempCnt;
 	int		m_nGrpBdCnt;
+
 	ULONGLONG	m_nSTickSensingLog;
 	ULONGLONG	m_nETickSensingLog;
 
@@ -136,6 +137,13 @@ private:
 	BOOL	m_bTempLowStartFlag;
 
 public:
+	enum SSA_MODE
+	{
+		SSA_MODE_NONE = 0,
+		SSA_MODE_10MS,
+		SSA_MODE_30MS
+	};
+
 	virtual BOOL PreTranslateMessage(MSG* pMsg);
 	afx_msg HBRUSH OnCtlColor(CDC* pDC, CWnd* pWnd, UINT nCtlColor);
 	afx_msg void OnTimer(UINT_PTR nIDEvent);
@@ -231,7 +239,7 @@ public:
 	afx_msg void OnBnClickedBtnMainOff10();
 
 	void	Gf_setAgingSSAStartStop(int group, int startstop);
-	void	Gf_loadScenarioPatternList(int group, CString ptnGroup, int* ssa_en, int* ssa_seton);
+	void	Gf_loadScenarioPatternList(int group, CString ptnGroup, int* ssa_en, int* ssa_seton, int* ssa_mode);
 
 	CComboBox m_cboActGrModelGroupList;
 	CComboBox m_cboActGrModelSelList;

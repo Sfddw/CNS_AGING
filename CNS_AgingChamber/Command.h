@@ -33,6 +33,8 @@ public:
 	BOOL Gf_setAgingSTART(int grp);
 	BOOL Gf_setAgingSTOP(int grp);
 	BOOL Gf_setAgingSSAStartStopGroup(int grp, BOOL onoff);
+	BOOL Gf_setAgingSSAStartStopGroup_10ms(int grp, BOOL onoff);
+	BOOL Gf_setAgingSSAStartStopGroup_30ms(int grp, BOOL onoff);
 	BOOL Gf_setAgingSSAStartStop(CString ch, BOOL onoff);
 	BOOL Gf_initDDRMemory(int grp, int ch);
 	BOOL Gf_setPower(int grp, float mVcc, float mVdd, float mVbl, float sVcc, float sVdd, float sVbl);

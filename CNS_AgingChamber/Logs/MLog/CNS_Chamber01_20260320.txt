@@ -1,0 +1,134 @@
+[07:55:29 823] 028529823	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-13 PM Mode
+[07:55:29 967] 028529967	[UDP] : Connected
+[07:55:29 991] 028529991	Comport : Open Fail
+[07:55:33 300] 028533300	[Exit Program] : Button Click
+[07:55:33 311] 028533311	[Question Message Event] : Dialog Open
+[07:55:33 316] 028533316	[Question Message] : Do you want Program Exit ?
+[07:55:33 985] 028533985	[Question Message Event] : Confirm
+[07:55:33 993] 028533993	[Exit Program] : Aging Stop - ALL Channel
+[07:55:33 997] 028533997	[Exit Program] : Power Off - ALL Channel
+[07:55:34 005] 028534005	[Power OFF] : Group-A
+[07:55:34 022] 028534022	[Power OFF] : Group-B
+[07:55:34 038] 028534038	[Power OFF] : Group-C
+[07:55:34 053] 028534053	[Power OFF] : Group-D
+[07:55:34 069] 028534069	[Power OFF] : Group-E
+[07:55:34 085] 028534085	[Power OFF] : Group-F
+[07:55:34 103] 028534103	[UDP] : Disconnected
+[08:20:27 303] 030027303	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-13 PM Mode
+[08:20:27 327] 030027327	[UDP] : Connected
+[08:20:27 335] 030027335	Comport : Open Fail
+[08:20:31 184] 030031184	[Pattern Information] : Dialog Open
+[08:20:51 114] 030051114	[Exit Program] : Button Click
+[08:20:51 129] 030051129	[Question Message Event] : Dialog Open
+[08:20:51 130] 030051130	[Question Message] : Do you want Program Exit ?
+[08:20:51 762] 030051762	[Question Message Event] : Confirm
+[08:20:51 770] 030051770	[Exit Program] : Aging Stop - ALL Channel
+[08:20:51 771] 030051771	[Exit Program] : Power Off - ALL Channel
+[08:20:51 778] 030051778	[Power OFF] : Group-A
+[08:20:51 803] 030051803	[Power OFF] : Group-B
+[08:20:51 819] 030051819	[Power OFF] : Group-C
+[08:20:51 835] 030051835	[Power OFF] : Group-D
+[08:20:51 851] 030051851	[Power OFF] : Group-E
+[08:20:51 869] 030051869	[Power OFF] : Group-F
+[08:20:51 883] 030051883	[UDP] : Disconnected
+[08:21:55 576] 030115576	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-13 PM Mode
+[08:21:55 596] 030115596	[UDP] : Connected
+[08:21:55 616] 030115616	Comport : Open Fail
+[08:22:11 963] 030131963	[Pattern Information] : Dialog Open
+[08:22:19 803] 030139803	[Exit Program] : Button Click
+[08:22:19 821] 030139821	[Question Message Event] : Dialog Open
+[08:22:19 822] 030139822	[Question Message] : Do you want Program Exit ?
+[08:22:20 422] 030140422	[Question Message Event] : Confirm
+[08:22:20 433] 030140433	[Exit Program] : Aging Stop - ALL Channel
+[08:22:20 433] 030140433	[Exit Program] : Power Off - ALL Channel
+[08:22:20 442] 030140442	[Power OFF] : Group-A
+[08:22:20 460] 030140460	[Power OFF] : Group-B
+[08:22:20 476] 030140476	[Power OFF] : Group-C
+[08:22:20 491] 030140491	[Power OFF] : Group-D
+[08:22:20 506] 030140506	[Power OFF] : Group-E
+[08:22:20 523] 030140523	[Power OFF] : Group-F
+[08:22:20 539] 030140539	[UDP] : Disconnected
+[08:35:04 555] 030904555	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-20 PM Mode
+[08:35:04 574] 030904574	[UDP] : Connected
+[08:35:04 585] 030904585	Comport : Open Fail
+[08:35:06 232] 030906232	[Exit Program] : Button Click
+[08:35:06 243] 030906243	[Question Message Event] : Dialog Open
+[08:35:06 244] 030906244	[Question Message] : Do you want Program Exit ?
+[08:35:06 813] 030906813	[Question Message Event] : Confirm
+[08:35:06 923] 030906923	[Exit Program] : Aging Stop - ALL Channel
+[08:35:06 924] 030906924	[Exit Program] : Power Off - ALL Channel
+[08:35:06 933] 030906933	[Power OFF] : Group-A
+[08:35:06 944] 030906944	[Power OFF] : Group-B
+[08:35:06 959] 030906959	[Power OFF] : Group-C
+[08:35:06 976] 030906976	[Power OFF] : Group-D
+[08:35:06 991] 030906991	[Power OFF] : Group-E
+[08:35:07 006] 030907006	[Power OFF] : Group-F
+[08:35:07 025] 030907025	[UDP] : Disconnected
+[09:06:15 492] 032775492	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-20 PM Mode
+[09:06:15 520] 032775520	[UDP] : Connected
+[09:06:15 538] 032775538	Comport : Open Fail
+[09:06:40 002] 032800002	[Question Message Event] : Dialog Open
+[09:06:40 003] 032800003	[Question Message] : Do you want use previous aging time?
+[09:06:40 829] 032800829	[Question Message Event] : Cancel
+[09:06:40 840] 032800840	[Aging Start] : Aging Time Reset
+[09:06:41 164] 032801164	[Aging Start] : GROUP-A
+[09:06:41 170] 032801170	[Power ON] : Group-A
+[09:06:41 887] 032801887	[AGING PATTERN INFO] : GROUP-A   Pattern Group [SSA(10MS)]     Pattern Count [2]
+[09:07:11 327] 032831327	[Aging End] : GROUP-A
+[09:07:11 429] 032831429	[Power OFF] : Group-A
+[09:07:14 769] 032834769	[Question Message Event] : Dialog Open
+[09:07:14 769] 032834769	[Question Message] : Do you want use previous aging time?
+[09:07:15 342] 032835342	[Question Message Event] : Cancel
+[09:07:15 354] 032835354	[Aging Start] : Aging Time Reset
+[09:07:15 787] 032835787	[Aging Start] : GROUP-A
+[09:07:15 791] 032835791	[Power ON] : Group-A
+[09:07:16 515] 032836515	[AGING PATTERN INFO] : GROUP-A   Pattern Group [SSA(30MS)]     Pattern Count [2]
+[09:07:23 162] 032843162	[Aging End] : GROUP-A
+[09:07:23 257] 032843257	[Power OFF] : Group-A
+[09:07:24 679] 032844679	[Exit Program] : Button Click
+[09:07:24 692] 032844692	[Question Message Event] : Dialog Open
+[09:07:24 693] 032844693	[Question Message] : Do you want Program Exit ?
+[09:07:25 308] 032845308	[Question Message Event] : Confirm
+[09:07:25 317] 032845317	[Exit Program] : Aging Stop - ALL Channel
+[09:07:25 319] 032845319	[Exit Program] : Power Off - ALL Channel
+[09:07:25 327] 032845327	[Power OFF] : Group-A
+[09:07:25 351] 032845351	[Power OFF] : Group-B
+[09:07:25 366] 032845366	[Power OFF] : Group-C
+[09:07:25 382] 032845382	[Power OFF] : Group-D
+[09:07:25 397] 032845397	[Power OFF] : Group-E
+[09:07:25 417] 032845417	[Power OFF] : Group-F
+[09:07:25 429] 032845429	[UDP] : Disconnected
+[09:08:44 022] 032924022	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-20 PM Mode
+[09:08:44 040] 032924040	[UDP] : Connected
+[09:08:44 053] 032924053	Comport : Open Fail
+[09:08:47 891] 032927891	[Pattern Information] : Dialog Open
+[09:09:04 255] 032944255	[Exit Program] : Button Click
+[09:09:04 268] 032944268	[Question Message Event] : Dialog Open
+[09:09:04 269] 032944269	[Question Message] : Do you want Program Exit ?
+[09:09:04 917] 032944917	[Question Message Event] : Confirm
+[09:09:04 923] 032944923	[Exit Program] : Aging Stop - ALL Channel
+[09:09:04 925] 032944925	[Exit Program] : Power Off - ALL Channel
+[09:09:04 933] 032944933	[Power OFF] : Group-A
+[09:09:04 945] 032944945	[Power OFF] : Group-B
+[09:09:04 960] 032944960	[Power OFF] : Group-C
+[09:09:04 975] 032944975	[Power OFF] : Group-D
+[09:09:04 991] 032944991	[Power OFF] : Group-E
+[09:09:05 006] 032945006	[Power OFF] : Group-F
+[09:09:05 025] 032945025	[UDP] : Disconnected
+[09:09:33 256] 032973256	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-03-20 PM Mode
+[09:09:33 276] 032973276	[UDP] : Connected
+[09:09:33 288] 032973288	Comport : Open Fail
+[09:09:34 965] 032974965	[Pattern Information] : Dialog Open
+[09:09:39 889] 032979889	[Exit Program] : Button Click
+[09:09:39 900] 032979900	[Question Message Event] : Dialog Open
+[09:09:39 900] 032979900	[Question Message] : Do you want Program Exit ?
+[09:09:40 494] 032980494	[Question Message Event] : Confirm
+[09:09:40 502] 032980502	[Exit Program] : Aging Stop - ALL Channel
+[09:09:40 503] 032980503	[Exit Program] : Power Off - ALL Channel
+[09:09:40 511] 032980511	[Power OFF] : Group-A
+[09:09:40 522] 032980522	[Power OFF] : Group-B
+[09:09:40 538] 032980538	[Power OFF] : Group-C
+[09:09:40 553] 032980553	[Power OFF] : Group-D
+[09:09:40 570] 032980570	[Power OFF] : Group-E
+[09:09:40 587] 032980587	[Power OFF] : Group-F
+[09:09:40 602] 032980602	[UDP] : Disconnected

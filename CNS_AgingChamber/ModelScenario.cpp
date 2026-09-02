@@ -540,7 +540,8 @@ void CModelScenario::Lf_initPatternGroup() {
 	hSearch = FindFirstFile(strfilepath, &wfd);
 
 	for (step = 0; step < SCE_MAX_STEP; step++) {
-		m_pCmbStepPattern[step]->AddString(_T("SSA"));
+		m_pCmbStepPattern[step]->AddString(_T("SSA(10MS)"));
+		m_pCmbStepPattern[step]->AddString(_T("SSA(30MS)"));
 	}
 
 	if (hSearch != INVALID_HANDLE_VALUE) {

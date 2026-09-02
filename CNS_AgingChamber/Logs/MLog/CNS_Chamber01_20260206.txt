@@ -665,3 +665,22 @@
 [13:08:26 642] 047306642	[Power OFF] : Group-E
 [13:08:26 657] 047306657	[Power OFF] : Group-F
 [13:08:26 674] 047306674	[UDP] : Disconnected
+[16:15:37 636] 058537636	Start Software : DL CNS Auto Aging - 1.4.2_R1  2026-02-06 PM Mode
+[16:15:37 673] 058537673	[UDP] : Connected
+[16:15:37 689] 058537689	Comport : Open Fail
+[16:15:39 723] 058539723	[Pattern Information] : Dialog Open
+[16:15:41 153] 058541153	[Model Information] : Dialog Open
+[16:19:16 754] 058756754	[Model Information] : Dialog Open
+[16:34:28 962] 059668962	[Exit Program] : Button Click
+[16:34:28 968] 059668968	[Question Message Event] : Dialog Open
+[16:34:28 978] 059668978	[Question Message] : Do you want Program Exit ?
+[16:34:29 618] 059669618	[Question Message Event] : Confirm
+[16:34:29 626] 059669626	[Exit Program] : Aging Stop - ALL Channel
+[16:34:29 632] 059669632	[Exit Program] : Power Off - ALL Channel
+[16:34:29 643] 059669643	[Power OFF] : Group-A
+[16:34:29 659] 059669659	[Power OFF] : Group-B
+[16:34:29 674] 059669674	[Power OFF] : Group-C
+[16:34:29 692] 059669692	[Power OFF] : Group-D
+[16:34:29 704] 059669704	[Power OFF] : Group-E
+[16:34:29 720] 059669720	[Power OFF] : Group-F
+[16:34:29 738] 059669738	[UDP] : Disconnected

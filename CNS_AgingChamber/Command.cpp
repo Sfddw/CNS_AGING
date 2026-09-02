@@ -648,6 +648,32 @@ BOOL CCommand::Gf_setAgingSSAStartStopGroup(int group, BOOL onoff) {
 	return ret;
 }
 
+BOOL CCommand::Gf_setAgingSSAStartStopGroup_10ms(int group, BOOL onoff) {
+	BOOL ret = FALSE;
+	int length = 0;
+	char szPacket[256] = { 0, };
+
+	sprintf_s(szPacket, "%01d%05d", onoff, 6);
+	length = strlen(szPacket);
+
+	ret = m_pApp->udp_sendPacketUDPGroup(group, TARGET_CTRL, 0, CMD_SET_SSA_START_STOP, length, szPacket, NACK);
+
+	return ret;
+}
+
+BOOL CCommand::Gf_setAgingSSAStartStopGroup_30ms(int group, BOOL onoff) {
+	BOOL ret = FALSE;
+	int length = 0;
+	char szPacket[256] = { 0, };
+
+	sprintf_s(szPacket, "%01d%05d", onoff, 2);
+	length = strlen(szPacket);
+
+	ret = m_pApp->udp_sendPacketUDPGroup(group, TARGET_CTRL, 0, CMD_SET_SSA_START_STOP, length, szPacket, NACK);
+
+	return ret;
+}
+
 BOOL CCommand::Gf_setAgingSSAStartStop(CString ch, BOOL onoff) {
 	BOOL ret = FALSE;
 	int length = 0;
